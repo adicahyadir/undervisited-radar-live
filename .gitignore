@@ -1,0 +1,7 @@
+.makefun-kit/
+__pycache__/
+.env*
+output/
+reports/
+.local-*
+.local-node22/
